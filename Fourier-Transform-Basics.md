@@ -12,3 +12,18 @@ Let’s look at the formula for the Fourier Transform (sometimes called the Four
 We’re turning a signal into a kind of recipe:
 "Take a little of 10 Hz, a lot of 60 Hz, some 120 Hz…"
 
+🌟 YES! That’s beautifully said.
+
+✅ It checks which frequencies are in the signal
+✅ And how much each one contributes
+
+We’re turning a signal into a kind of recipe:
+"Take a little of 10 Hz, a lot of 60 Hz, some 120 Hz…"
+
+<img width="1300" height="404" alt="image" src="https://github.com/user-attachments/assets/5463a3ee-c46c-432e-be3c-9e004bf6e367" />
+
+#### Question for you:
+Before we take the Fourier Transform — what do you think it will show?
+What frequency will it detect?
+
+Let’s predict first. 😊
