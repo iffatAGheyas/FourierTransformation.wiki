@@ -169,3 +169,38 @@ Because:
 <img width="1148" height="686" alt="image" src="https://github.com/user-attachments/assets/1107e764-d0bb-4784-95d8-93df46159eae" />
 <img width="1512" height="814" alt="image" src="https://github.com/user-attachments/assets/b1627b6d-2871-4811-9fa3-5bbc622c2bdd" />
 <img width="1342" height="534" alt="image" src="https://github.com/user-attachments/assets/c7a50c84-2c74-487f-84f1-f70bf6ce3f3c" />
+
+---
+<img width="1774" height="952" alt="image" src="https://github.com/user-attachments/assets/34b26a65-ae30-419e-bec3-ca67bdef0ac5" />
+<img width="1192" height="798" alt="image" src="https://github.com/user-attachments/assets/3d4fd75c-a1f9-4707-a787-6036edab8163" />
+<img width="1570" height="846" alt="image" src="https://github.com/user-attachments/assets/b648a623-c368-4377-829c-5466700e1e96" />
+<img width="976" height="744" alt="image" src="https://github.com/user-attachments/assets/655a3ba4-afaf-4c63-a30f-291248fb81d3" />
+<img width="1182" height="284" alt="image" src="https://github.com/user-attachments/assets/3fd2cf85-970d-43d6-9331-0cf80282e1dd" />
+<img width="1110" height="906" alt="image" src="https://github.com/user-attachments/assets/53ad37cc-9c9b-4abe-a4f8-e4d29abb12a4" />
+
+# STFT
+Yes! 🎉 The Short-Time Fourier Transform (STFT) is the next level — perfect for signals that change over time, like speech or music.
+
+Let’s build the idea together.
+
+You already know:
+Fourier Transform tells us what frequencies are in the signal
+
+But it loses when they happen
+
+🤔 Why is that a problem?
+Imagine hearing this sound:
+
+🎵 “Low note… pause… high note!”
+
+The regular Fourier Transform would just say:
+
+“There’s low and high frequency” — but not when each happened!
+
+STFT idea:
+🪟 “Look at a small window of the signal, then take the Fourier Transform.”
+
+We slide a window along the signal, step by step, and get a new Fourier Transform each time. This shows:
+
+🕒 Time vs Frequency — like a little movie of changing frequencies.
+
