@@ -33,3 +33,67 @@ Let’s predict first. 😊
 <img width="1262" height="180" alt="image" src="https://github.com/user-attachments/assets/69bf5115-dff7-4580-9151-19769ca15480" />
 <img width="1254" height="914" alt="image" src="https://github.com/user-attachments/assets/f249bbbe-bcb7-4532-b356-e05534e8e5f3" />
 <img width="1358" height="354" alt="image" src="https://github.com/user-attachments/assets/0bbd181f-6914-4014-8d17-034282ae862d" />
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+from scipy.fft import fft, fftfreq
+
+# Time settings
+Fs = 1000  # Samples per second
+T = 1 / Fs  # Time step
+t = np.arange(0, 1, T)  # 1 second
+
+# Time-domain signal: cosine wave at 5 Hz
+x = np.cos(2 * np.pi * 5 * t)
+
+# Fourier Transform
+N = len(t)
+X = fft(x)
+freqs = fftfreq(N, T)
+
+# Use only positive frequencies
+X_mag = 2.0 / N * np.abs(X[:N // 2])
+freqs_pos = freqs[:N // 2]
+
+# Plot time domain
+plt.figure(figsize=(12, 4))
+plt.subplot(1, 2, 1)
+plt.plot(t, x)
+plt.title("Time Domain")
+plt.xlabel("Time (s)")
+plt.ylabel("Amplitude")
+
+# Plot frequency domain
+plt.subplot(1, 2, 2)
+plt.stem(freqs_pos, X_mag, basefmt=" ")
+plt.title("Frequency Domain")
+plt.xlabel("Frequency (Hz)")
+plt.ylabel("Magnitude")
+plt.xlim(0, 20)
+
+plt.tight_layout()
+plt.show()
+
+```
+This will show:
+
+📈 A cosine wave in the time domain.
+
+🎯 Two spikes in the frequency domain at 5 Hz and -5 Hz (mirrored, but we show just the positive half).
+
+
+<img width="1254" height="736" alt="image" src="https://github.com/user-attachments/assets/e0af5629-d797-45b4-b198-249d8fdf468a" />
+
+Great question! 🤔 The array you're seeing looks like it has 4 columns, but that’s just how it's displayed — not how the data is actually stored.
+
+### What’s going on?
+Python (specifically NumPy) is printing a 1D array (just a single list of values), but to make it easier to read, it wraps the output into columns that fit on your screen.
+
+👉 So even though it looks like 4 columns, it’s still just:
+
+
+x=[1.0, 0.9995, 0.9980, …]
+—a long row of values representing the cosine wave sampled over time.
+
+If you want to check the actual shape of the array, you can run:
