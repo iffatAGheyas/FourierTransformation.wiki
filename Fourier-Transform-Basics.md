@@ -27,3 +27,9 @@ Before we take the Fourier Transform — what do you think it will show?
 What frequency will it detect?
 
 Let’s predict first. 😊
+
+<img width="1596" height="670" alt="image" src="https://github.com/user-attachments/assets/fe1737de-917d-4162-98c7-0019991a939d" />
+
+<img width="1262" height="180" alt="image" src="https://github.com/user-attachments/assets/69bf5115-dff7-4580-9151-19769ca15480" />
+<img width="1254" height="914" alt="image" src="https://github.com/user-attachments/assets/f249bbbe-bcb7-4532-b356-e05534e8e5f3" />
+<img width="1358" height="354" alt="image" src="https://github.com/user-attachments/assets/0bbd181f-6914-4014-8d17-034282ae862d" />
