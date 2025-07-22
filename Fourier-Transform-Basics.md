@@ -155,3 +155,11 @@ mag = np.abs(X)
 <img width="1220" height="774" alt="image" src="https://github.com/user-attachments/assets/2a77fe11-00ab-479a-9091-ff464eb6a478" />
 
 <img width="1316" height="616" alt="image" src="https://github.com/user-attachments/assets/ade6916e-9b9c-45d8-bd5d-d8c903ffe07a" />
+
+## Why do we see nonzero values elsewhere?
+Because:
+
+- Computers use floating-point math, and can't represent zero exactly all the time
+
+- Even though the true answer has only 5 Hz, you still get tiny wiggles elsewhere — just numerical noise
+
