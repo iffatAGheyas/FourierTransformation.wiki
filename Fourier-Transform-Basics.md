@@ -163,3 +163,4 @@ Because:
 
 - Even though the true answer has only 5 Hz, you still get tiny wiggles elsewhere — just numerical noise
 
+<img width="2230" height="730" alt="image" src="https://github.com/user-attachments/assets/df55bdce-3d10-4c32-967c-c138f41ecb01" />
