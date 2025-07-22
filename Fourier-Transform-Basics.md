@@ -97,3 +97,61 @@ x=[1.0, 0.9995, 0.9980, …]
 —a long row of values representing the cosine wave sampled over time.
 
 If you want to check the actual shape of the array, you can run:
+
+```python
+x.shape
+```
+<img width="360" height="134" alt="image" src="https://github.com/user-attachments/assets/f2a7010c-1bfd-47f7-bb24-f1f7692c3ee7" />
+
+<img width="1120" height="704" alt="image" src="https://github.com/user-attachments/assets/4ff831fc-6d27-4961-ae7c-122e8e1a5bd4" />
+
+Great! 🎯 You’re looking at the array of frequencies that match each part of the Fourier Transform result.
+
+Let’s explain what’s happening:
+
+### What is freqs?
+It’s an array of frequency values (in Hz) that line up with the Fourier coefficients in the FFT result.
+
+So if:
+
+- You sampled the signal at 1000 samples/sec (which you did ✅),
+
+- And you collected 1000 samples (1 second of data),
+
+Then the FFT gives you 1000 values back — each one representing a different frequency component.
+
+<img width="1622" height="562" alt="image" src="https://github.com/user-attachments/assets/65f3f215-7db8-4272-9496-82cf61120594" />
+
+⚠️ Important Note:
+Some of these frequencies are negative (like −1 Hz, −2 Hz, …), but they’re not shown here yet. FFT puts them in the second half of the array. You’d see them if you didn’t slice the FFT.
+
+That’s why we usually only look at the positive half for real signals.
+
+💯 YES — you're absolutely right!
+
+This freqs array just tells you:
+
+🔢 Which frequencies each FFT output value corresponds to
+
+But to know:
+
+🎚️ How much of each frequency is present in the signal
+
+—you need to look at the magnitude of the FFT values.
+
+So we need both:
+freqs: tells us the labels (like 0 Hz, 1 Hz, 2 Hz, …)
+
+|X| or np.abs(X): tells us the strength of each frequency
+
+##### Let’s say:
+
+```python
+X = fft(x)
+mag = np.abs(X)
+
+```
+
+<img width="1220" height="774" alt="image" src="https://github.com/user-attachments/assets/2a77fe11-00ab-479a-9091-ff464eb6a478" />
+
+<img width="1316" height="616" alt="image" src="https://github.com/user-attachments/assets/ade6916e-9b9c-45d8-bd5d-d8c903ffe07a" />
